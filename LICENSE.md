@@ -1,4 +1,4 @@
-# 
+# Profissional Glary Utilities scripts para Mac OS | Seguro Glary Utilities scripts para PC Windows. Com historico de versoes e conversao de formatos — otimizado para máximo desempenho em cada plataforma.
 
 
 
